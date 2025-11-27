@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primer Sitio Web</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Primer Sitio Web</h1>
+        <p>Bienvenido a esta página creada como práctica de HTML, CSS y JavaScript.</p>
+    </header>
+
+    <section>
+        <h2>Biografía</h2>
+        <img src="img/foto.png" alt="Foto genérica" class="foto">
+        <p>Hola, esta es una página de ejemplo creada para practicar la estructura de
+        una página web estática. Aquí se muestra información de ejemplo usando
+        html, estilos con css y validaciones con javascript.</p>
+    </section>
+
+    <section>
+        <h2>Mis Hobbies (Lista desordenada)</h2>
+        <ul>
+            <li>Leer artículos interesantes</li>
+            <li>Explorar nuevas herramientas web</li>
+            <li>Escuchar música</li>
+            <li>Ver tutoriales</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Tareas Prioritarias (Lista ordenada)</h2>
+        <ol>
+            <li>Revisar el contenido del curso</li>
+            <li>Realizar ejercicios prácticos</li>
+            <li>Completar entregables</li>
+            <li>Publicar el proyecto</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Horario semanal (Tabla)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Día</th>
+                    <th>Actividad</th>
+                    <th>Horario</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Lunes</td>
+                    <td>Estudiar HTML</td>
+                    <td>2 horas</td>
+                </tr>
+                <tr>
+                    <td>Martes</td>
+                    <td>Práctica CSS</td>
+                    <td>2 horas</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td>
+                    <td>JavaScript básico</td>
+                    <td>3 horas</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td>
+                    <td>Proyecto personal</td>
+                    <td>2 horas</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Formulario de contacto</h2>
+        <form id="formulario">
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Correo:</label>
+            <input type="email" id="correo" required>
+
+            <label>Motivo de contacto:</label>
+            <input type="text" id="motivo" required>
+
+            <label>Mensaje:</label>
+            <textarea id="mensaje" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="resultado"></p>
+    </section>
+
+</body>
+</html>
